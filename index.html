@@ -139,7 +139,7 @@ document.querySelectorAll('.r').forEach(function(el,i){el.style.transitionDelay=
 // music (synthesised music-box lullaby, ~64s)
 var AC,master,timer,DUR=64,muted=false;
 /* ===== OWN MUSIC: paste a direct link to your MP3 between the quotes (e.g. "https://.../song.mp3"). Leave empty to use the built-in tune. ===== */
-var MUSIC_SRC="";
+var MUSIC_SRC="walima.mp3";
 var AUD;
 function playMusic(){
  if(MUSIC_SRC){AUD=AUD||new Audio();AUD.src=MUSIC_SRC;AUD.onended=closeInv;AUD.onerror=function(){MUSIC_SRC="";playMusic()};var p=AUD.play();if(p&&p.catch)p.catch(function(){MUSIC_SRC="";playMusic()});return}
